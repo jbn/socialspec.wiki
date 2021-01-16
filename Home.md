@@ -5,7 +5,6 @@
 
 # Good Incidents
 
-- [How One Stupid Tweet Blew Up Justine Sacco’s Life](https://www.nytimes.com/2015/02/15/magazine/how-one-stupid-tweet-ruined-justine-saccos-life.html)
-
 # Bad Incidents
 
+- [How One Stupid Tweet Blew Up Justine Sacco’s Life](https://www.nytimes.com/2015/02/15/magazine/how-one-stupid-tweet-ruined-justine-saccos-life.html)
