@@ -6,6 +6,7 @@
 # Good Incidents
 
 - [#WeMetOnTwitter](https://twitter.com/hashtag/WeMetOnTwitter?src=hashtag_click) 
+- [Reconnection](https://twitter.com/noahIol/status/1352381560943759372)
 
 # Bad Incidents
 
